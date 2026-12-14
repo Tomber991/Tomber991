@@ -1,6 +1,6 @@
 <div align="center">
   
-# **Tomber991**
+# **Tomas Schmidt**
 
 [![Instagram](https://img.shields.io/badge/Instagram-@tomas.schm-E4405F?logo=instagram&logoColor=white)](https://instagram.com/tomas.schm)
 [![YouTube](https://img.shields.io/badge/YouTube-Tomber-red?logo=youtube)](https://www.youtube.com/@Tomber991/featured)
