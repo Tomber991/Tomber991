@@ -11,7 +11,7 @@
 ---
 
 ## 👨‍💻 Sobre mí
-Soy un desarrollador en formación con interés en **software, juegos y tecnología aplicada**.  
+Desarrollador independiente con interés en **software, juegos y tecnología aplicada**.  
 Actualmente me encuentro construyendo proyectos que combinan programación, creatividad  
 y diseño de experiencias digitales.
 
