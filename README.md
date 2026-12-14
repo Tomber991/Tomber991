@@ -3,7 +3,7 @@
 # **Tomas Schmidt**
 
 [![Instagram](https://img.shields.io/badge/Instagram-@tomas.schm-E4405F?logo=instagram&logoColor=white)](https://instagram.com/tomas.schm)
-[![YouTube](https://img.shields.io/badge/YouTube-Tomber-red?logo=youtube)](https://www.youtube.com/@Tomber991/featured)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/TU_USUARIO)
 [![Roblox](https://img.shields.io/badge/Roblox-Tomber-red?logo=roblox)](https://www.roblox.com/users/168664559/profile)
 
 </div>
