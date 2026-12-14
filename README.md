@@ -42,3 +42,5 @@ y diseño de experiencias digitales.
 <div align="center">
   <em>991</em>
 </div>
+
+![](./game.gif)
