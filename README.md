@@ -4,6 +4,7 @@
 
 [![Instagram](https://img.shields.io/badge/Instagram-@tomas.schm-E4405F?logo=instagram&logoColor=white)](https://instagram.com/tomas.schm)
 [![X](https://img.shields.io/badge/X-@User_991_-000000?logo=x&logoColor=white)](https://x.com/User_991_)
+[![Roblox](https://img.shields.io/badge/Roblox-Tomber-red?logo=roblox)](https://www.roblox.com/users/168664559/profile)
 </div>
 
 ---
